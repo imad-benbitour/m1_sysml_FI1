@@ -1,0 +1,53 @@
+{
+  "version": 9,
+  "structuredDefaults": "inherited",
+  "anchors": {
+    "MonPremierModele": {
+      "gv": {
+        "gvViews": {
+          "group": {
+            "layout": {
+              "MonPremierModele::SystemeVelocommande": {
+                "x": 8,
+                "y": 128,
+                "parentKey": null,
+                "collapsedW": 150,
+                "collapsedH": 108
+              },
+              "MonPremierModele::monVelocommande": {
+                "x": -303.3633452332251,
+                "y": -91.27943510643104,
+                "parentKey": null,
+                "collapsedW": 123,
+                "collapsedH": 72
+              }
+            },
+            "ports": {},
+            "edgeRoutes": {},
+            "edgeAnchors": {},
+            "edgeGeometry": {
+              "definedBy:MonPremierModele::monVelocommande->MonPremierModele::SystemeVelocommande": {
+                "sourceHandle": "bottom",
+                "targetHandle": "top:0.497",
+                "path": "M -241.86334523322512,-19.279435106431038L 82.55,128",
+                "lineStyle": "straight",
+                "sourcePoint": {
+                  "x": -241.86334523322512,
+                  "y": -19.279435106431038
+                },
+                "targetPoint": {
+                  "x": 82.55,
+                  "y": 128
+                },
+                "label": {
+                  "x": -79.65667261661257,
+                  "y": 54.36028244678448
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
