@@ -6,6 +6,6 @@ port capteurVitesse;
 }
 // Instanciation du système
 part monVelocommande : SystemeVelocommande {
-poids = 17;
+poids = 18;
 }
 }
