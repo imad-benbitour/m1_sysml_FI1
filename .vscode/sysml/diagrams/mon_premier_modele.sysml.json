@@ -8,15 +8,15 @@
           "group": {
             "layout": {
               "MonPremierModele::SystemeVelocommande": {
-                "x": 8,
-                "y": 128,
+                "x": 82,
+                "y": 79,
                 "parentKey": null,
                 "collapsedW": 150,
                 "collapsedH": 108
               },
               "MonPremierModele::monVelocommande": {
-                "x": -303.3633452332251,
-                "y": -91.27943510643104,
+                "x": -164.36334523322512,
+                "y": -100.27943510643104,
                 "parentKey": null,
                 "collapsedW": 123,
                 "collapsedH": 72
@@ -29,19 +29,19 @@
               "definedBy:MonPremierModele::monVelocommande->MonPremierModele::SystemeVelocommande": {
                 "sourceHandle": "bottom",
                 "targetHandle": "top:0.497",
-                "path": "M -241.86334523322512,-19.279435106431038L 82.55,128",
+                "path": "M -102.86334523322512,-28.279435106431038L 156.55,79",
                 "lineStyle": "straight",
                 "sourcePoint": {
-                  "x": -241.86334523322512,
-                  "y": -19.279435106431038
+                  "x": -102.86334523322512,
+                  "y": -28.279435106431038
                 },
                 "targetPoint": {
-                  "x": 82.55,
-                  "y": 128
+                  "x": 156.55,
+                  "y": 79
                 },
                 "label": {
-                  "x": -79.65667261661257,
-                  "y": 54.36028244678448
+                  "x": 26.843327383387447,
+                  "y": 25.36028244678448
                 }
               }
             }
