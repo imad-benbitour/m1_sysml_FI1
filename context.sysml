@@ -36,8 +36,8 @@ package armedix {
         part logicielPUI: LogicielPUI[0..1];
         part dossierPatient: DossierPatient[0..1];
         part Carte_Bancaire: Carte_Bancaire[0..1];
-        part CarteProfessionnelle : CarteProfessionnelle ;
-        part CarteVitale : CarteVitale ;
+        part carteProfessionnelle : carteProfessionnelle ;
+        part carteVitale : carteVitale ;
         part reseauElectrique: ReseauElectrique;
 
 
