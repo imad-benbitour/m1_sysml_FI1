@@ -5,6 +5,7 @@ package armedix {
     action preleverMedicament {
         attribute stockDisponible : Boolean;
         attribute prelevementAutorise : Boolean;
+        attribute paiementfail : Boolean;
 
         action lireOrdonnance;                  /* action 1 */
         action verifierDroitEtStock;            /* action 2 */
@@ -33,7 +34,7 @@ package armedix {
         succession decide1 if prelevementAutorise then recevoirPaiement;
 
         succession recevoirPaiement then decide2;
-        succession decide2 if paiementEffectue then ouvrirCompartiment;
+        succession decide2 if not paiementfail then ouvrirCompartiment;
         succession decide2 if paiementfail then afficherpaiementFail;
 
 
@@ -43,7 +44,6 @@ package armedix {
         succession cloturerEtMettreAJour then done;
         succession afficherVersComptoir then done;
         succession afficherRupture then done;
-        succession afficher paiementFail then done;
         succession afficherpaiementFail then done;
     }
 }
