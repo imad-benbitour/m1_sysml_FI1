@@ -14,9 +14,11 @@ package armedix {
         action cloturerEtMettreAJour;           /* action 6 */
         action afficherVersComptoir;            /* action 7 */
         action afficherRupture;                 /* action 8 */
+        action afficherpaiementFail;            /* action 9 */
 
         decide decide0;
         decide decide1;
+        decide decide2;
 
         first start;
         succession start then lireOrdonnance;
@@ -27,14 +29,21 @@ package armedix {
         succession decide0 if not stockDisponible then afficherRupture;
 
         succession recevoirValidationPharmacien then decide1;
-        succession decide1 if prelevementAutorise then recevoirPaiement;
         succession decide1 if not prelevementAutorise then afficherVersComptoir;
+        succession decide1 if prelevementAutorise then recevoirPaiement;
 
-        succession recevoirPaiement then ouvrirCompartiment;
+        succession recevoirPaiement then decide2;
+        succession decide2 if paiementEffectue then ouvrirCompartiment;
+        succession decide2 if paiementfail then afficherpaiementFail;
+
+
+        
         succession ouvrirCompartiment then cloturerEtMettreAJour;
 
         succession cloturerEtMettreAJour then done;
         succession afficherVersComptoir then done;
         succession afficherRupture then done;
+        succession afficher paiementFail then done;
+        succession afficherpaiementFail then done;
     }
 }
