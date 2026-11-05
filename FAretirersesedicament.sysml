@@ -20,6 +20,7 @@ package armedix {
         decide decide0;
         decide decide1;
         decide decide2;
+        merge merge0;
 
         first start;
         succession start then lireOrdonnance;
@@ -31,7 +32,8 @@ package armedix {
 
         succession recevoirValidationPharmacien then decide1;
         succession decide1 if not prelevementAutorise then afficherVersComptoir;
-        succession decide1 if prelevementAutorise then recevoirPaiement;
+        succession decide1 if prelevementAutorise then merge0;
+        succession merge0 then recevoirPaiement;
 
         succession recevoirPaiement then decide2;
         succession decide2 if not paiementfail then ouvrirCompartiment;
@@ -44,6 +46,6 @@ package armedix {
         succession cloturerEtMettreAJour then done;
         succession afficherVersComptoir then done;
         succession afficherRupture then done;
-        succession afficherpaiementFail then done;
+        succession afficherpaiementFail then merge0;
     }
 }
