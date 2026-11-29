@@ -35,9 +35,9 @@ package armedix {
         part logicielOfficine: LogicielOfficine[0..1];
         part logicielPUI: LogicielPUI[0..1];
         part dossierPatient: DossierPatient[0..1];
-        part Carte_Bancaire: Carte_Bancaire[0..1];
-        part carteProfessionnelle : carteProfessionnelle ;
-        part carteVitale : carteVitale ;
+        part carteBancaire: Carte_Bancaire[0..1];
+        part carteProfessionnelle: CarteProfessionnelle[*];
+        part carteVitale: CarteVitale[*];
         part reseauElectrique: ReseauElectrique;
 
 
@@ -55,9 +55,7 @@ package armedix {
         flow alimente from reseauElectrique to armediX;   
         flow presenteCarteProfessionnelle from carteProfessionnelle to armediX; 
         flow presenteCarteVitale from carteVitale to armediX; 
-        flow presente from Carte_Bancaire to armediX;
-        flow presenteCarteProfessionnelle from carteProfessionnelle to armediX;  
-        flow presenteCarteVitale from carteVitale to armediX;   
+        flow presenteCarteBancaire from carteBancaire to armediX;
         connect armediX to medicament;   
         connect armediX to reseauElectrique;
         
