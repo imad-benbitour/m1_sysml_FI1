@@ -2,7 +2,7 @@ package armedixContexte {
     private import armedixParts::*;
 
     part def Contexte {
-        part armediX: ArmediXEvolution;
+        part armediX: ArmediXEvolution; /* comment */
         part usagers: Usagers;
         part equipePharmacie: EquipePharmacie;
         part cadreSante: CadreSante[0..1];
